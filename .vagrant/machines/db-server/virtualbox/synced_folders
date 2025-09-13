@@ -1,0 +1,1 @@
+{"virtualbox":{"/vagrant/database":{"create":true,"guestpath":"/vagrant/database","hostpath":"C:/DevOps/medCommerce-devops/database","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"C:/DevOps/medCommerce-devops","disabled":false,"__vagrantfile":true}}}
